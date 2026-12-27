@@ -10,3 +10,4 @@ run_worker_first = ["/api/*"]
 [vars]
 SUPABASE_ANON_KEY = "sb_publishable_tVx0upKUsIdWDhiU4Bj7vg_N495e1ec"
 SUPABASE_URL = "https://ohsotjurnncgbkflpiko.supabase.co"
+OWNER_USER_ID = "2bfddb40-a07a-47db-a584-321d739e9ad5"

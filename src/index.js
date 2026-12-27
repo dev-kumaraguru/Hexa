@@ -6,7 +6,10 @@ export default {
     if (url.pathname === "/api/health") {
       return Response.json({
         status: "Backend running",
-        application: "Hexa"
+        supabaseConfigured: Boolean(
+          env.SUPABASE_URL &&
+          env.SUPABASE_ANON_KEY
+        )
       });
     }
 

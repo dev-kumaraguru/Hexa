@@ -1,4 +1,3 @@
-
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -6,10 +5,10 @@ export default {
     if (url.pathname === "/api/health") {
       return Response.json({
         status: "Backend running",
-        supabaseConfigured: Boolean(
-          env.SUPABASE_URL &&
-          env.SUPABASE_ANON_KEY
-        )
+        urlExists: !!env.SUPABASE_URL,
+        keyExists: !!env.SUPABASE_ANON_KEY,
+        urlLength: env.SUPABASE_URL?.length || 0,
+        keyLength: env.SUPABASE_ANON_KEY?.length || 0
       });
     }
 
